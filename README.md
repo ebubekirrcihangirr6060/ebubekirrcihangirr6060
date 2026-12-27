@@ -1,32 +1,31 @@
-# Hi there, I'm Ebubekir Cihangir! 👋
+# Hi, I'm Ebubekir
 
-### 👨‍💻 Software Engineering Student | Autonomous Systems & Robotics Developer
+I'm a software engineering student at Gümüşhane University. I work on security tools, robotics and 3D-printed hardware.
 
-I am a second-year Software Engineering student at Gümüşhane University with a strong passion for embedded systems, robotics, and cybersecurity. Whether I'm designing a 3D-printed transradial bionic arm, developing autonomous navigation systems, or competing in CTF challenges, I love bridging the gap between hardware and software. 
+## Query Astrolabe
 
-* 🔭 Currently working on **Swarm UAV algorithms** and **Autonomous Micro-Tunnel Systems**.
-* 🌱 Deepening my knowledge in **Software Design Patterns (SOLID)**, **ROS2**, and **Cybersecurity**.
-* 👯 Collaborating with the *KIZILELMALILAR* team on telemetry data filtering algorithms (CosmoFilter).
-* ⚡ Fun fact: When I'm not coding or slicing 3D models in OrcaSlicer, you can find me playing 11-a-side football, swimming, or training!
+[Query Astrolabe](https://github.com/ebubekirrcihangirr6060/query-astrolabe) finds database queries that run inside loops (N+1) in Java and Spring code, including ones hidden behind other methods. It only reads source files, so you don't need a build, a database or a server to try it.
 
----
+## Open source contributions
 
-### 🛠️ Tech Stack & Tools
-* **Languages:** C++, C#, Python, JavaScript
-* **Concepts & Architecture:** Object-Oriented Programming (OOP), SOLID Principles, Design Patterns
-* **Cybersecurity:** CTF, Nmap, Metasploit
-* **Tools & Platforms:** Git/GitHub, Docker, OrcaSlicer
+Fixes that have been merged:
 
----
+- [mitmproxy](https://github.com/mitmproxy/mitmproxy/pull/8740): pad the Magisk certificate subject hash to 8 digits
+- [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates/pull/18629): detect exposed Locust dashboards that use the current web UI
+- [Cisco mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner/pull/417): handle quoted commands on Windows
+- [Wazuh MCP Server](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/205): read local vulnerability feeds from Windows paths
 
-### 🚀 Featured Projects
+[All my merged pull requests](https://github.com/search?q=author%3Aebubekirrcihangirr6060+is%3Apr+is%3Amerged&type=pullrequests)
 
-* 🦾 **[3D-Bask-I-Transradial-Dirsek-Alt-Protez](https://github.com/ebubekircihangirr6060/3D-Bask-I-Transradial-Dirsek-Alt-Protez):** A functional, 3D-printed transradial bionic arm prototype designed using robotics and embedded systems.
-* 🚇 **[Otonom Rota Destekli Mikro Tünel Sistemi](https://github.com/ebubekircihangirr6060/Otonom-Rota-Destekli-Mikro-T-nel-Sistemi):** An autonomous micro-tunnel navigation robot prototype combining GPR and INS sensor data with AI.
-* 🛰️ **[Space_Fixer_2.9 (CosmoFilter)](https://github.com/ebubekircihangirr6060/Space_Fixer_2.9):** A telemetry data filtering and cleaning algorithm developed for radiation-corrupted data, utilizing NASA/ESA datasets.
-* 🆔 **[BioID](https://github.com/ebubekircihangirr6060/BioID):** A biometric student attendance tracking system using fingerprint technology, complete with a comprehensive SRS documentation.
+## Other projects
 
----
+- [CosmoFilter](https://github.com/ebubekirrcihangirr6060/Space_Fixer_2.9): cleans telemetry data corrupted by radiation. Built in Python with team KIZILELMALILAR at a hackathon.
+- [Transradial prosthetic arm](https://github.com/ebubekirrcihangirr6060/3D-Bask-l-Transradial-Dirsek-Alt-Protez): design documents for a 3D-printed below-elbow arm.
+- [Micro-tunnel robot](https://github.com/ebubekirrcihangirr6060/Otonom-Rota-Destekli-Mikro-T-nel-Sistemi): design documents for a robot that finds its way underground with radar and inertial sensors.
+- [BioID](https://github.com/ebubekirrcihangirr6060/BioID): requirements document for a fingerprint attendance system.
 
-### 📊 GitHub Stats
-![Ebubekir's GitHub stats](https://github-readme-stats.vercel.app/api?username=ebubekircihangirr6060&show_icons=true&theme=radical)
+## Tools I use
+
+C++, C#, Python, Java, JavaScript, Docker, Nmap, Metasploit, OrcaSlicer
+
+When I'm away from the computer I play football, swim or train.
