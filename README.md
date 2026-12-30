@@ -6,47 +6,46 @@
 <a href="mailto:ebubekircihangir1@gmail.com"><img src="assets/email.svg" alt="Email"></a>
 </p>
 
-I'm **Ebubekir**, a software engineering student at Gümüşhane University. I build developer tools, fix bugs in open source security projects, and design robots and 3D-printed hardware.
+I'm **Ebubekir**, a software engineering student at Gümüşhane University. I build developer and security tools and fix bugs in open-source security projects.
 
 ## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub>01 / JAVA TOOL</sub>
-<h3><a href="https://github.com/ebubekirrcihangirr6060/query-astrolabe">Query Astrolabe</a></h3>
-<p>Finds database queries that run inside loops (N+1) in Java and Spring code, including ones hidden behind other methods. No build, database or server needed.</p>
+<sub>01 / PYTHON CLI &amp; AGENT SKILL</sub>
+<h3><a href="https://github.com/ebubekirrcihangirr6060/orkfly">orkfly</a></h3>
+<p>Runs OpenRocket 24.12 without its window to test every motor that fits a design, runs parameter sweeps, and builds single-page HTML flight reports.</p>
 </td>
 <td width="50%" valign="top">
-<sub>02 / HACKATHON</sub>
-<h3><a href="https://github.com/ebubekirrcihangirr6060/Space_Fixer_2.9">CosmoFilter</a></h3>
-<p>Cleans telemetry data corrupted by radiation. Built in Python with team KIZILELMALILAR.</p>
+<sub>02 / JAVA STATIC ANALYSIS</sub>
+<h3><a href="https://github.com/ebubekirrcihangirr6060/query-astrolabe">Query Astrolabe</a></h3>
+<p>Finds N+1 database queries inside loops in Java and Spring code, including ones hidden behind helper methods. No build, database, or server needed.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub>03 / DESIGN DOCUMENTS</sub>
-<h3><a href="https://github.com/ebubekirrcihangirr6060/3D-Bask-l-Transradial-Dirsek-Alt-Protez">Transradial prosthetic arm</a></h3>
-<p>Design documents for a 3D-printed below-elbow arm.</p>
+<sub>03 / SPRING BOOT API</sub>
+<h3><a href="https://github.com/ebubekirrcihangirr6060/refactorlab-api">RefactorLab API</a></h3>
+<p>Layered Spring Boot REST API for code-smell analysis and refactoring suggestions.</p>
 </td>
 <td width="50%" valign="top">
-<sub>04 / DESIGN DOCUMENTS</sub>
-<h3><a href="https://github.com/ebubekirrcihangirr6060/Otonom-Rota-Destekli-Mikro-T-nel-Sistemi">Micro-tunnel robot</a></h3>
-<p>Design documents for a robot that finds its way underground with radar and inertial sensors.</p>
+<sub>04 / PYTHON PIPELINE</sub>
+<h3><a href="https://github.com/ebubekirrcihangirr6060/Space_Fixer_2.9">CosmoFilter</a></h3>
+<p>Cleans radiation-corrupted telemetry data. Built in Python with team KIZILELMALILAR.</p>
 </td>
 </tr>
 </table>
 
-## Merged into open source
+## Selected open-source work
 
-| Project | What I fixed |
-| --- | --- |
-| [mitmproxy](https://github.com/mitmproxy/mitmproxy/pull/8740) | Pad the Magisk certificate subject hash to 8 digits |
-| [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates/pull/18629) | Detect exposed Locust dashboards that use the current web UI |
-| [Cisco mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner/pull/417) | Handle quoted commands on Windows |
-| [Wazuh MCP Server](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/205) | Read local vulnerability feeds from Windows paths |
+- **Prowler (7 merged):** Fixed false-PASS cloud security checks across Cloudflare DMARC ([#14096](https://github.com/prowler-cloud/prowler/pull/14096)), CloudFront failover ([#14097](https://github.com/prowler-cloud/prowler/pull/14097)), VPC peering ([#14098](https://github.com/prowler-cloud/prowler/pull/14098)), Direct Connect ([#14100](https://github.com/prowler-cloud/prowler/pull/14100)), Kubernetes `hostPID`/`hostIPC` ([#14140](https://github.com/prowler-cloud/prowler/pull/14140)), ASFF grouping ([#14152](https://github.com/prowler-cloud/prowler/pull/14152)), and empty GitHub repos ([#14153](https://github.com/prowler-cloud/prowler/pull/14153)).
+- **mitmproxy (3 merged):** Fixed console crashes on empty command lists ([#8759](https://github.com/mitmproxy/mitmproxy/pull/8759)), case-insensitive `Connection` header parsing ([#8758](https://github.com/mitmproxy/mitmproxy/pull/8758)), and 8-digit Magisk certificate subject hash padding ([#8740](https://github.com/mitmproxy/mitmproxy/pull/8740)).
+- **DefectDojo (4 merged):** Fixed scanner parsers for ZAP confidence ([#17341](https://github.com/DefectDojo/django-DefectDojo/pull/17341)), CycloneDX ([#17343](https://github.com/DefectDojo/django-DefectDojo/pull/17343)), Trivy CWE placeholders ([#17344](https://github.com/DefectDojo/django-DefectDojo/pull/17344)), and clean Horusec scans ([#17313](https://github.com/DefectDojo/django-DefectDojo/pull/17313)).
+- **Wazuh MCP Server (10 merged):** Fixed alert-truncation reporting, Redis readiness probes, fleet-wide IP block counts, SCA scoring, and Windows feed paths ([#205](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/205)–[#219](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/219)).
+- **Cisco mcp-scanner ([#417](https://github.com/cisco-ai-defense/mcp-scanner/pull/417)) & ProjectDiscovery nuclei-templates ([#18629](https://github.com/projectdiscovery/nuclei-templates/pull/18629)):** Fixed quoted stdio commands on Windows and updated Locust dashboard detection.
 
-[All my merged pull requests](https://github.com/search?q=author%3Aebubekirrcihangirr6060+is%3Apr+is%3Amerged&type=pullrequests)
+[All merged open-source pull requests](https://github.com/search?q=author%3Aebubekirrcihangirr6060+is%3Apr+is%3Amerged+-user%3Aebubekirrcihangirr6060+-org%3At3gemstone&type=pullrequests)
 
 ## Tools I use
 
