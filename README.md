@@ -30,20 +30,21 @@ I'm **Ebubekir**, a software engineering student at Gümüşhane University. I b
 <p>Layered Spring Boot REST API for code-smell analysis and refactoring suggestions.</p>
 </td>
 <td width="50%" valign="top">
-<sub>04 / PYTHON PIPELINE</sub>
+<sub>04 / PYTHON DASHBOARD</sub>
 <h3><a href="https://github.com/ebubekirrcihangirr6060/Space_Fixer_2.9">CosmoFilter</a></h3>
-<p>Cleans radiation-corrupted telemetry data. Built in Python with team KIZILELMALILAR.</p>
+<p>Streamlit dashboard that removes radiation spikes from simulated spacecraft telemetry. Built with team KIZILELMALILAR at a hackathon.</p>
 </td>
 </tr>
 </table>
 
 ## Selected open-source work
 
-- **Prowler (7 merged):** Fixed false-PASS cloud security checks across Cloudflare DMARC ([#14096](https://github.com/prowler-cloud/prowler/pull/14096)), CloudFront failover ([#14097](https://github.com/prowler-cloud/prowler/pull/14097)), VPC peering ([#14098](https://github.com/prowler-cloud/prowler/pull/14098)), Direct Connect ([#14100](https://github.com/prowler-cloud/prowler/pull/14100)), Kubernetes `hostPID`/`hostIPC` ([#14140](https://github.com/prowler-cloud/prowler/pull/14140)), ASFF grouping ([#14152](https://github.com/prowler-cloud/prowler/pull/14152)), and empty GitHub repos ([#14153](https://github.com/prowler-cloud/prowler/pull/14153)).
+- **Prowler (8 merged):** Fixed false-PASS cloud security checks across Cloudflare DMARC ([#14096](https://github.com/prowler-cloud/prowler/pull/14096)), CloudFront failover ([#14097](https://github.com/prowler-cloud/prowler/pull/14097)), VPC peering ([#14098](https://github.com/prowler-cloud/prowler/pull/14098)), Direct Connect ([#14100](https://github.com/prowler-cloud/prowler/pull/14100)), Kubernetes `hostPID`/`hostIPC` ([#14140](https://github.com/prowler-cloud/prowler/pull/14140)), ASFF grouping ([#14152](https://github.com/prowler-cloud/prowler/pull/14152)), unreadable Vercel environment variables ([#13912](https://github.com/prowler-cloud/prowler/pull/13912)), and empty GitHub repos ([#14153](https://github.com/prowler-cloud/prowler/pull/14153)).
 - **mitmproxy (3 merged):** Fixed console crashes on empty command lists ([#8759](https://github.com/mitmproxy/mitmproxy/pull/8759)), case-insensitive `Connection` header parsing ([#8758](https://github.com/mitmproxy/mitmproxy/pull/8758)), and 8-digit Magisk certificate subject hash padding ([#8740](https://github.com/mitmproxy/mitmproxy/pull/8740)).
-- **DefectDojo (4 merged):** Fixed scanner parsers for ZAP confidence ([#17341](https://github.com/DefectDojo/django-DefectDojo/pull/17341)), CycloneDX ([#17343](https://github.com/DefectDojo/django-DefectDojo/pull/17343)), Trivy CWE placeholders ([#17344](https://github.com/DefectDojo/django-DefectDojo/pull/17344)), and clean Horusec scans ([#17313](https://github.com/DefectDojo/django-DefectDojo/pull/17313)).
-- **Wazuh MCP Server (10 merged):** Fixed alert-truncation reporting, Redis readiness probes, fleet-wide IP block counts, SCA scoring, and Windows feed paths ([#205](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/205)–[#219](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/219)).
+- **DefectDojo (5 merged):** Fixed scanner parsers for ZAP confidence ([#17341](https://github.com/DefectDojo/django-DefectDojo/pull/17341)), CycloneDX ([#17343](https://github.com/DefectDojo/django-DefectDojo/pull/17343)), Trivy CWE placeholders ([#17344](https://github.com/DefectDojo/django-DefectDojo/pull/17344)), SonarQube issue types and CVSS scores ([#17375](https://github.com/DefectDojo/django-DefectDojo/pull/17375)), and clean Horusec scans ([#17313](https://github.com/DefectDojo/django-DefectDojo/pull/17313)).
+- **Wazuh MCP Server (11 merged):** Fixed alert-truncation reporting, Redis readiness probes, fleet-wide IP block counts, SCA scoring, Windows feed paths ([#205](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/205)–[#219](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/219)), and partial threat counts in security reports ([#255](https://github.com/alokemajumder/Wazuh-MCP-Server/pull/255)).
 - **Cisco mcp-scanner ([#417](https://github.com/cisco-ai-defense/mcp-scanner/pull/417)) & ProjectDiscovery nuclei-templates ([#18629](https://github.com/projectdiscovery/nuclei-templates/pull/18629)):** Fixed quoted stdio commands on Windows and updated Locust dashboard detection.
+- **stave (2 merged):** Corrected docs on an EC2 finding and the IAM control count ([#187](https://github.com/sufield/stave/pull/187)), and the IAM trust test wording ([#195](https://github.com/sufield/stave/pull/195)).
 
 [All merged open-source pull requests](https://github.com/search?q=author%3Aebubekirrcihangirr6060+is%3Apr+is%3Amerged+-user%3Aebubekirrcihangirr6060+-org%3At3gemstone&type=pullrequests)
 
